@@ -1,0 +1,19 @@
+
+# Build output
+build/
+
+# Compiled files
+*.elf
+*.bin
+*.hex
+*.map
+*.o
+
+# IDE settings
+.vscode/
+
+# macOS files
+.DS_Store
+
+# Windows files
+Thumbs.db
